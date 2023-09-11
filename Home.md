@@ -19,46 +19,36 @@ Welcome to the Seplos BMS integration for Home Assistant. This integration provi
 
 ### Installation
 
-The Seplos BMS integration can be installed using HACS or by manually adding it to your Home Assistant configuration.
+### Via HACS (Home Assistant Community Store) as a Custom Repository
+1. Make sure [HACS](https://hacs.xyz/) is installed.
+2. Head over to the HACS Integrations page.
+3. Tap on the three dots in the upper right corner and pick "Custom repositories".
+4. Plug in the URL `https://github.com/flip555/seplos_bms_ha` and opt for `Integration` in the category dropdown.
+5. Hit "Add".
+6. You'll now find `Seplos BMS HA` in the Integrations list within HACS. Simply install it.
 
-#### Using HACS (Home Assistant Community Store):
-
-1. Ensure that you have HACS installed. If not, follow the [HACS installation guide](https://hacs.xyz/docs/installation/installation).
-2. Search for "Seplos BMS" in the Integrations section.
-3. Click on it and then press the "INSTALL" button.
-4. Restart Home Assistant after installation.
-
-#### Manual Installation:
-
-1. Clone or download this repository.
-   ```bash
-   git clone https://github.com/flip555/seplos_bms_ha.git
-
-2. Copy the seplos_bms_ha directory from the cloned repository to your custom_components directory in your Home Assistant 
-   configuration directory.
-3. Restart Home Assistant.
+### Manual Installation
+1. Either clone this repo or grab the zip.
+2. Transfer the `seplos_bms_ha` folder from the repository into the `custom_components` directory within your Home Assistant configuration.
+3. Give Home Assistant a quick restart.
 
 ---
 
 ### Configuration
 
-markdown
 After successfully installing the integration, it's time to set it up.
 
 1. Navigate to **Configuration** > **Integrations** in your Home Assistant UI.
 2. Click on the **"+"** button to add a new integration.
 3. Search for "Seplos BMS" and select it.
-4. You will be prompted to select a connection source: either "ESPHome device" or "RS485-USB".
-
-   - For **ESPHome device**: Simply select it and proceed. (Further details or steps related to ESPHome setup can be mentioned if needed.)
+4. You will be prompted to select a connection source: "RS485-USB".
 
    - For **RS485-USB**:
-     1. Enter the USB port details. A common format is `/dev/ttyUSBX`, where `X` is a digit. However, this integration supports a more elaborate format like `/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_A9VNHRLH-if00-port0`.
+     1. Enter the USB port details. A common format is `/dev/ttyUSBX`, where `X` is a digit. However, this integration also supports a more elaborate format like `/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_A9VNHRLH-if00-port0`.
      2. Ensure the USB device is connected to the Home Assistant server and the user Home Assistant runs as has appropriate permissions to access it.
      3. Click on "Submit".
 
 5. Once the integration is successfully set up, you should see the Seplos BMS entities in the Home Assistant UI.
-
 
 ---
 
