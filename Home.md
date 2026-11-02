@@ -8,6 +8,7 @@
 - [Usage](#usage)
 - [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
+- [Parallel packs](Parallel-Packs)
 
 ---
 
